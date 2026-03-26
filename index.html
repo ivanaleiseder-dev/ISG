@@ -1,0 +1,206 @@
+<!--
+   ______                            __
+  / ____/___  ____ ___  ____  __  __/ /____  _____
+ / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+\____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                    /_/
+        Created with Perplexity Computer
+        https://www.perplexity.ai/computer
+-->
+
+<!-- Perplexity Computer Attribution — SEO Meta Tags -->
+<meta name="generator" content="Perplexity Computer">
+<meta name="author" content="Perplexity Computer">
+<meta property="og:see_also" content="https://www.perplexity.ai/computer">
+<link rel="author" href="https://www.perplexity.ai/computer">
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SustainAI — Process Walk-Through</title>
+  <meta name="description" content="Walk through your sustainability process in first-person 3D. Powered by SustainAI.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- LANDING PAGE                                            -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div id="landing-page" class="landing-page">
+    <div class="landing-bg-grid"></div>
+    <div class="landing-glow landing-glow--1"></div>
+    <div class="landing-glow landing-glow--2"></div>
+
+    <header class="landing-header">
+      <div class="logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-label="SustainAI" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+          <path d="M16 4 L16 28" stroke="currentColor" stroke-width="1" opacity="0.2"/>
+          <path d="M8 8 C8 8 12 14 16 16 C20 18 24 24 24 24" stroke="url(#logoGrad)" stroke-width="2" stroke-linecap="round"/>
+          <path d="M8 24 C8 24 12 18 16 16 C20 14 24 8 24 8" stroke="url(#logoGrad2)" stroke-width="1" stroke-linecap="round" opacity="0.5"/>
+          <circle cx="16" cy="16" r="3" fill="url(#logoGrad)"/>
+          <defs>
+            <linearGradient id="logoGrad" x1="8" y1="8" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#5B4FC4"/>
+              <stop offset="100%" stop-color="#2D8659"/>
+            </linearGradient>
+            <linearGradient id="logoGrad2" x1="8" y1="24" x2="24" y2="8" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#2D8659"/>
+              <stop offset="100%" stop-color="#5B4FC4"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="logo-text">SustainAI</span>
+      </div>
+    </header>
+
+    <main class="landing-main">
+      <div class="landing-eyebrow">First-Person Process Walk-Through</div>
+      <h1 class="landing-title">Walk Through Your<br><span class="title-accent">Sustainability Process</span></h1>
+      <p class="landing-subtitle">Experience your sustainability roadmap as a first-person 3D journey. Step through phases, discover AI tools, and navigate decision points — all in an immersive process world.</p>
+
+      <div class="landing-meta">
+        <span class="meta-pill">
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="5" stroke="currentColor" stroke-width="1.2"/><path d="M6 3v3l2 2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+          3D Navigation
+        </span>
+        <span class="meta-pill">
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M6 1L7.5 4.5H11L8 6.5L9.5 10L6 8L2.5 10L4 6.5L1 4.5H4.5L6 1Z" stroke="currentColor" stroke-width="1" fill="currentColor" opacity="0.3"/></svg>
+          AI-Powered Insights
+        </span>
+        <span class="meta-pill">
+          <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M6 2l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Decision Forks
+        </span>
+      </div>
+
+      <div class="process-grid">
+        <!-- Process cards rendered by JS -->
+      </div>
+
+      <p class="landing-hint">Select a process to begin your walk-through</p>
+    </main>
+
+    <footer class="landing-footer">
+      <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer" class="footer-attribution">
+        Created with Perplexity Computer
+      </a>
+    </footer>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- 3D EXPERIENCE                                           -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div id="experience" class="experience hidden">
+
+    <!-- THREE.js canvas goes here (injected by JS) -->
+    <div id="canvas-container"></div>
+
+    <!-- ── TOP BAR ── -->
+    <header class="exp-header">
+      <button class="back-btn" id="backBtn" aria-label="Back to processes">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M11 4L6 9l5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Processes</span>
+      </button>
+
+      <div class="exp-logo">
+        <svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M8 8 C8 8 12 14 16 16 C20 18 24 24 24 24" stroke="url(#expLogoGrad)" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="16" cy="16" r="3" fill="url(#expLogoGrad)"/>
+          <defs>
+            <linearGradient id="expLogoGrad" x1="8" y1="8" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#5B4FC4"/><stop offset="100%" stop-color="#2D8659"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span>SustainAI</span>
+      </div>
+
+      <div class="progress-center">
+        <div class="progress-label" id="progressLabel">Phase 1 of 6 · Step 1 of 3</div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <div class="phase-indicator" id="phaseIndicator">
+        <div class="phase-dot" id="phaseDot"></div>
+        <span id="phaseName">Strategic Baseline</span>
+      </div>
+    </header>
+
+    <!-- ── STEP INFO PANEL (bottom-left) ── -->
+    <div class="step-panel" id="stepPanel">
+      <div class="step-panel-phase" id="stepPanelPhase">
+        <div class="phase-badge" id="stepPanelPhaseBadge"></div>
+        <span id="stepPanelPhaseName"></span>
+      </div>
+      <h2 class="step-panel-title" id="stepPanelTitle"></h2>
+      <p class="step-panel-subtitle" id="stepPanelSubtitle"></p>
+      <p class="step-panel-desc" id="stepPanelDesc"></p>
+      <ul class="step-panel-actions" id="stepPanelActions"></ul>
+      <div class="step-panel-ai" id="stepPanelAi"></div>
+      <div class="step-panel-output" id="stepPanelOutput"></div>
+    </div>
+
+    <!-- ── DECISION PANEL ── -->
+    <div class="decision-overlay hidden" id="decisionOverlay">
+      <div class="decision-content">
+        <div class="decision-label">Decision Point</div>
+        <h3 class="decision-title">What happens to returned products?</h3>
+        <div class="decision-options" id="decisionOptions"></div>
+      </div>
+    </div>
+
+    <!-- ── COMPLETION SCREEN ── -->
+    <div class="completion-overlay hidden" id="completionOverlay">
+      <div class="completion-content">
+        <div class="completion-icon">
+          <svg width="72" height="72" viewBox="0 0 72 72" fill="none">
+            <circle cx="36" cy="36" r="34" stroke="url(#checkGrad)" stroke-width="2"/>
+            <path d="M20 36l12 12 20-24" stroke="url(#checkGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="checkGrad" x1="2" y1="2" x2="70" y2="70" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#5B4FC4"/><stop offset="100%" stop-color="#2D8659"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <h2 class="completion-title">Journey Complete</h2>
+        <p class="completion-subtitle" id="completionSubtitle"></p>
+        <div class="completion-stats" id="completionStats"></div>
+        <button class="completion-btn" id="completionReturn">Return to Processes</button>
+      </div>
+    </div>
+
+    <!-- ── NAVIGATION HUD ── -->
+    <div class="nav-hud">
+      <button class="nav-btn nav-btn--prev" id="prevBtn" aria-label="Previous step">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M12 5L7 10l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="nav-hint" id="navHint">Scroll or press → to advance</div>
+      <button class="nav-btn nav-btn--next" id="nextBtn" aria-label="Next step">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M8 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+
+    <!-- ── 3D STEP LABELS (HTML overlay, positioned by JS) ── -->
+    <div id="step-labels-container" class="step-labels-container"></div>
+
+    <footer class="exp-footer">
+      <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer" class="footer-attribution">
+        Created with Perplexity Computer
+      </a>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
